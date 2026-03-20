@@ -1,0 +1,496 @@
+{
+  "placeholderImages": [
+    {
+      "id": "home-hero-1",
+      "description": "Luxury leather workshop with craftsmanship tools",
+      "imageUrl": "/images/leather-workshop.jpg",
+      "imageHint": "leather workshop"
+    },
+    {
+      "id": "home-hero-2",
+      "description": "Elegant display at a luxury fashion showcase",
+      "imageUrl": "/images/fashion-showcase.jpg",
+      "imageHint": "fashion showcase"
+    },
+    {
+      "id": "home-hero-3",
+      "description": "Sustainable luxury concept with eco-friendly materials",
+      "imageUrl": "/images/sustainable-materials.jpg",
+      "imageHint": "sustainable materials"
+    },
+       {
+      "id": "home-hero-4",
+      "description": "Aged barrels in a traditional cognac cellar",
+      "imageUrl": "/images/cognac-cellar.jpg",
+      "imageHint": "cognac cellar"
+    },
+    {
+      "id": "home-hero-5",
+      "description": "Elegant arrangement of perfume bottles and diamond jewelry",
+      "imageUrl": "/images/perfume-jewelry.jpg",
+      "imageHint": "perfume jewelry"
+    }, 
+    {
+      "id": "maison-dior",
+      "description": "Elegant dress from Dior fashion house",
+      "imageUrl": "/images/elegant-dress.jpg",
+      "imageHint": "elegant dress"
+    },
+    {
+      "id": "maison-hennessy",
+      "description": "Luxury bottle of Hennessy cognac",
+      "imageUrl": "/images/cognac-bottle.jpg",
+      "imageHint": "cognac bottle"
+    },
+    {
+      "id": "maison-celine",
+      "description": "Luxury leather handbag from Celine",
+      "imageUrl": "/images/leather-handbag.jpg",
+      "imageHint": "leather handbag"
+    },
+    {
+      "id": "maison-fendi",
+      "description": "Luxury fashion accessories from Fendi",
+      "imageUrl": "/images/fashion-accessories.jpg",
+      "imageHint": "fashion accessories"
+    },
+    {
+      "id": "home-heritage",
+      "description": "Vintage photo showing heritage craftsmanship",
+      "imageUrl": "/images/vintage-craftsmanship.jpg",
+      "imageHint": "vintage craftsmanship"
+    },
+    {
+      "id": "commitment-artisanal",
+      "description": "Artisan working on a craft",
+      "imageUrl": "/images/artisan-craft.jpg",
+      "imageHint": "artisan craft"
+    },
+    {
+      "id": "commitment-environmental",
+      "description": "Lush green forest representing environmental responsibility",
+      "imageUrl": "/images/green-forest.jpg",
+      "imageHint": "green forest"
+    },
+    {
+      "id": "commitment-cultural",
+      "description": "Ancient architecture representing cultural patronage",
+      "imageUrl": "/images/ancient-architecture.jpg",
+      "imageHint": "ancient architecture"
+    },
+    {
+      "id": "group-hero",
+      "description": "Modern architecture of a luxury corporate headquarters",
+      "imageUrl": "/images/modern-architecture.jpg",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "group-model",
+      "description": "Detailed view of an artisan's hands in a luxury workshop",
+      "imageUrl": "/images/artisan-hands.jpg",
+      "imageHint": "artisan hands"
+    },
+    {
+      "id": "group-leader-1",
+      "description": "Stephen",
+      "imageUrl": "/images/executive-portrait-1.jpg",
+      "imageHint": "executive portrait"
+    },
+    {
+      "id": "group-leader-2",
+      "description": "otivo",
+      "imageUrl": "/images/executive-portrait-2.jpg",
+      "imageHint": "executive portrait"
+    },
+    {
+      "id": "group-leader-3",
+      "description": "milly",
+      "imageUrl": "/images/executive-portrait-3.jpg",
+      "imageHint": "executive portrait"
+    },
+    {
+      "id": "group-leader-4",
+      "description": "nderitu",
+      "imageUrl": "/images/executive-portrait-4.jpg",
+      "imageHint": "executive portrait"
+    },
+    {
+      "id": "commitments-life360",
+      "description": "Eco-friendly manufacturing process",
+      "imageUrl": "/images/eco-friendly.png",
+      "imageHint": "eco friendly"
+    },
+    {
+      "id": "commitments-artisan",
+      "description": "Artisan receiving training on traditional skills",
+      "imageUrl": "/images/artisan-training.jpg",
+      "imageHint": "artisan training"
+    },
+    {
+      "id": "maisons-page-dior",
+      "description": "Elegant Dior dress on display",
+      "imageUrl": "/images/elegant-dress-2.jpg",
+      "imageHint": "elegant dress"
+    },
+    {
+      "id": "maisons-page-hennessy",
+      "description": "Luxury Hennessy cognac bottle",
+      "imageUrl": "/images/cognac-bottle-2.jpg",
+      "imageHint": "cognac bottle"
+    },
+    {
+      "id": "maisons-page-celine",
+      "description": "Luxury leather accessories and handbag",
+      "imageUrl": "/images/leather-accessories.jpg",
+      "imageHint": "leather accessories"
+    },
+    {
+      "id": "maisons-page-fendi",
+      "description": "Luxury Fendi fashion accessories",
+      "imageUrl": "/images/fashion-accessories-2.jpg",
+      "imageHint": "fashion accessories"
+    },
+    {
+      "id": "maisons-page-tagheuer",
+      "description": "Precision luxury watch timepiece",
+      "imageUrl": "/images/luxury-watch.jpg",
+      "imageHint": "luxury watch"
+    },
+    {
+      "id": "maisons-page-givenchy",
+      "description": "Luxury perfume bottle and cosmetics",
+      "imageUrl": "/images/perfume-bottle.jpg",
+      "imageHint": "perfume bottle"
+    },
+    {
+      "id": "maisons-page-sephora",
+      "description": "Interior of a luxury beauty retail store",
+      "imageUrl": "/images/beauty-store.jpg",
+      "imageHint": "beauty store"
+    },
+    {
+      "id": "maisons-page-loropiana",
+      "description": "Luxury cashmere fashion item from Loro Piana",
+      "imageUrl": "/images/cashmere-fashion.jpg",
+      "imageHint": "cashmere fashion"
+    },
+    {
+      "id": "maison-detail-dior",
+      "description": "Flagship store of Dior",
+      "imageUrl": "/images/flagship-store.jpg",
+      "imageHint": "flagship store"
+    },
+    {
+      "id": "maison-detail-hennessy",
+      "description": "Hennessy cognac bottle in a luxury distillery setting",
+      "imageUrl": "/images/luxury-distillery.jpg",
+      "imageHint": "luxury distillery"
+    },
+    {
+      "id": "maison-detail-celine",
+      "description": "Collection of Celine luxury leather bags",
+      "imageUrl": "/images/leather-bags.jpg",
+      "imageHint": "leather bags"
+    },
+    {
+      "id": "news-exhibition",
+      "description": "Art exhibition in a modern gallery",
+      "imageUrl": "/images/art-exhibition.jpg",
+      "imageHint": "art exhibition"
+    },
+    {
+      "id": "news-sustainability",
+      "description": "Eco friendly manufacturing plant",
+      "imageUrl": "/images/eco-manufacturing.jpg",
+      "imageHint": "eco manufacturing"
+    },
+    {
+      "id": "news-employer",
+      "description": "Team building in a luxury workplace",
+      "imageUrl": "/images/team-building.jpg",
+      "imageHint": "team building"
+    },
+    {
+      "id": "news-expansion",
+      "description": "Luxury retail store in an Asian city",
+      "imageUrl": "/images/retail-asia.jpg",
+      "imageHint": "retail asia"
+    },
+    {
+      "id": "news-heritage",
+      "description": "Artisan demonstrating traditional heritage craftsmanship",
+      "imageUrl": "/images/heritage-craft.jpg",
+      "imageHint": "heritage craft"
+    },
+    {
+      "id": "news-financials",
+      "description": "Chart showing business finance growth",
+      "imageUrl": "/images/finance-growth.jpg",
+      "imageHint": "finance growth"
+    },
+    {
+      "id": "people-1",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-1.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-2",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-2.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-3",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-3.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-4",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-4.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-5",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-5.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-6",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-6.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-7",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-7.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-8",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-8.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-9",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-9.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-10",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-10.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-11",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-11.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-12",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-12.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-13",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-13.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-14",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-14.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-15",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-15.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-16",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-16.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-17",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-17.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-18",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-18.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-19",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-19.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-20",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-20.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-21",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-21.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-22",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-22.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-23",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-23.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-24",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-24.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-25",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-25.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-26",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-26.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-27",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-27.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-28",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-28.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-29",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-29.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-30",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-30.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-31",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-31.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-32",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-32.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-33",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-33.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-34",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-34.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-35",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-35.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-36",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-36.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-37",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-37.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-38",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-38.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-39",
+      "description": "Portrait of a professional woman",
+      "imageUrl": "/images/professional-portrait-39.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "people-40",
+      "description": "Portrait of a professional man",
+      "imageUrl": "/images/professional-portrait-40.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "maisons-hero",
+      "description": "Runway at a high-fashion show",
+      "imageUrl": "/images/fashion-runway.jpg",
+      "imageHint": "fashion runway"
+    },
+    {
+      "id": "commitments-hero",
+      "description": "Lush, green jungle canopy",
+      "imageUrl": "/images/jungle-canopy.jpg",
+      "imageHint": "jungle canopy"
+    },
+    {
+      "id": "careers-hero",
+      "description": "Modern, collaborative office space",
+      "imageUrl": "/images/office-space.jpg",
+      "imageHint": "office space"
+    },
+    {
+      "id": "blog-hero",
+      "description": "Person writing in a stylish notebook",
+      "imageUrl": "/images/writing-notebook.jpg",
+      "imageHint": "writing notebook"
+    }
+  ]
+}

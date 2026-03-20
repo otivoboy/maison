@@ -1,0 +1,260 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Luxury Cream & Gold Palette */
+    --background: 43 33% 95%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 43 33% 95%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 43 33% 95%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 35.8 91.7% 50.6%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 35.8 91.7% 50.6%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+@layer components {
+  /* Luxury Button */
+  .btn-luxury {
+    @apply px-8 py-3 font-sans text-sm tracking-widest uppercase border border-foreground text-foreground bg-transparent transition-all duration-300 hover:bg-foreground hover:text-background;
+  }
+  .btn-gold {
+    @apply px-8 py-3 font-sans text-sm tracking-widest uppercase border border-accent bg-accent text-accent-foreground transition-all duration-300 hover:opacity-90;
+  }
+
+  .read-more-btn {
+    @apply inline-block uppercase text-xs tracking-[2px] px-4 py-2.5 mt-4 border border-white no-underline transition-colors;
+    color: hsl(var(--accent));
+  }
+  .read-more-btn:hover {
+    @apply bg-white/10;
+    border-color: hsl(var(--accent));
+  }
+
+  /* Section Spacing */
+  .section-padding {
+    @apply px-4 md:px-8 py-16 md:py-24;
+  }
+  .section-max-width {
+    @apply max-w-7xl mx-auto;
+  }
+
+  /* Luxury Divider */
+  .luxury-divider {
+    @apply h-px bg-gradient-to-r from-transparent via-border to-transparent;
+  }
+
+  .bg-layer-1,
+  .bg-layer-2 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 200%;
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    opacity: 0.75;
+    z-index: -2;
+    pointer-events: none;
+  }
+
+  .bg-layer-1 {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3e%3crect width='200' height='200' fill='hsl(43 33% 95%)'/%3e%3cline x1='0' y1='100' x2='100' y2='0' stroke='hsl(43 20% 85%)' stroke-width='1'/%3e%3cline x1='100' y1='200' x2='200' y2='100' stroke='hsl(43 20% 85%)' stroke-width='1'/%3e%3cline x1='100' y1='0' x2='200' y2='100' stroke='hsl(43 20% 85%)' stroke-width='1'/%3e%3cline x1='0' y1='100' x2='100' y2='200' stroke='hsl(43 20% 85%)' stroke-width='1'/%3e%3c/svg%3e");
+  }
+  
+  .bg-layer-2 {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3e%3crect width='200' height='200' fill='hsl(43 33% 95%)'/%3e%3cline x1='0' y1='0' x2='200' y2='200' stroke='hsl(43 20% 89%)' stroke-width='1'/%3e%3cline x1='200' y1='0' x2='0' y2='200' stroke='hsl(43 20% 89%)' stroke-width='1'/%3e%3c/svg%3e");
+    opacity: 0.45;
+    z-index: -3;
+  }
+
+  /* Hero Carousel Preview Styles */
+  #carousel .slide {
+      transition-property: opacity, width, left;
+      transition-timing-function: ease-in-out;
+      transition-duration: 500ms;
+  }
+  #carousel.preview-right .slide.active {
+      width: 50%;
+  }
+  #carousel.preview-right .slide.next {
+      width: 50%;
+      left: 50%;
+      opacity: 1;
+      z-index: 5;
+  }
+  #carousel.preview-left .slide.active {
+      width: 50%;
+      left: 50%;
+  }
+  #carousel.preview-left .slide.prev {
+      width: 50%;
+      left: 0;
+      opacity: 1;
+      z-index: 5;
+  }
+
+  /* Animated OTIVO Logo */
+  #otivo-text-animated {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1px;
+    transition: stroke-dashoffset 4s ease-in-out;
+  }
+  
+  #otivo-text-animated.is-drawn {
+    stroke-dashoffset: 0 !important;
+  }
+
+  .gallery-row-container::-webkit-scrollbar {
+    display: none;
+  }
+  .gallery-row-container {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+
+  /* Login/Signup Flip Card Styles */
+  .flip-card {
+      width: 100%;
+      height: 420px;
+      position: relative;
+      background-color: transparent;
+      perspective: 1000px;
+      text-align: center;
+  }
+  .flip-card__inner {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+  }
+  .toggle:checked ~ .flip-card .flip-card__inner {
+      transform: rotateY(180deg);
+  }
+  .flip-card__front, .flip-card__back {
+      position: absolute;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      width: 100%;
+      height: 100%;
+  }
+  .flip-card__back {
+      transform: rotateY(180deg);
+  }
+  .switch-label {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 50px;
+      height: 20px;
+  }
+  .card-side::before {
+      position: absolute;
+      content: 'Log in';
+      left: -120px;
+      top: 0;
+      width: 100px;
+      font-weight: 600;
+      text-decoration: underline;
+      color: #323232;
+      transition: text-decoration 0.3s;
+      text-align: right;
+  }
+  .card-side::after {
+      position: absolute;
+      content: 'Sign up';
+      left: 70px;
+      top: 0;
+      width: 100px;
+      font-weight: 600;
+      text-decoration: none;
+      color: #323232;
+      transition: text-decoration 0.3s;
+      text-align: left;
+  }
+  .toggle:checked ~ .switch-container .switch-label .card-side::before {
+      text-decoration: none;
+  }
+  .toggle:checked ~ .switch-container .switch-label .card-side::after {
+      text-decoration: underline;
+  }
+  #slider-track.flipped {
+      background-color: #2d8cf0;
+  }
+  #slider-knob.flipped {
+      transform: translateX(30px);
+  }
+
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
